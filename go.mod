@@ -1,10 +1,10 @@
 module github.com/bborbe/ping
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/actgardner/gogen-avro/v9 v9.2.0
-	github.com/bborbe/service v1.12.2
+	github.com/bborbe/service v1.12.3
 	github.com/google/addlicense v1.2.0
 	github.com/incu6us/goimports-reviser/v3 v3.13.2
 	github.com/kisielk/errcheck v1.30.0
@@ -14,15 +14,15 @@ require (
 )
 
 require (
-	github.com/bborbe/argument/v2 v2.13.13 // indirect
-	github.com/bborbe/collection v1.21.9 // indirect
-	github.com/bborbe/errors v1.7.1 // indirect
-	github.com/bborbe/math v1.4.21 // indirect
-	github.com/bborbe/parse v1.12.8 // indirect
-	github.com/bborbe/run v1.13.0 // indirect
-	github.com/bborbe/sentry v1.11.1 // indirect
-	github.com/bborbe/time v1.27.29 // indirect
-	github.com/bborbe/validation v1.5.12 // indirect
+	github.com/bborbe/argument/v2 v2.13.14 // indirect
+	github.com/bborbe/collection v1.21.10 // indirect
+	github.com/bborbe/errors v1.7.2 // indirect
+	github.com/bborbe/math v1.4.22 // indirect
+	github.com/bborbe/parse v1.12.10 // indirect
+	github.com/bborbe/run v1.13.1 // indirect
+	github.com/bborbe/sentry v1.11.2 // indirect
+	github.com/bborbe/time v1.27.31 // indirect
+	github.com/bborbe/validation v1.5.13 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -36,12 +36,12 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
-	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d // indirect
+	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/telemetry v0.0.0-20261124234621-1402bdb29cb5 // indirect
+	golang.org/x/telemetry v0.0.0-20261202151440-a64a06f94404 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
